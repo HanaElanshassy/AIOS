@@ -1,0 +1,8 @@
+psutil
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+joblib
+pytest

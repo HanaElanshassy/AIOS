@@ -28,3 +28,10 @@ gp1_demo/deadlock-test
 graph.local.json
 
 /actuator/target/
+
+# I/O predictor local capture artifacts
+io_work/data/
+io_work/logs/*.txt
+*.db
+*.db-wal
+*.db-shm
